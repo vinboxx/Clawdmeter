@@ -38,7 +38,7 @@ pub struct BoardInfo {
 }
 
 /// Every hardware env in `firmware/platformio.ini` (not `sim` / `native`).
-pub const BOARDS: [BoardInfo; 32] = [
+pub const BOARDS: [BoardInfo; 33] = [
     BoardInfo {
         env: "waveshare_amoled_216",
         name: "AMOLED 2.16",
@@ -107,6 +107,18 @@ pub const BOARDS: [BoardInfo; 32] = [
         height: 480,
         buy_url: "https://www.waveshare.com/esp32-s3-touch-lcd-2.1.htm?&aff_id=149786",
         summary: "480×480 · round",
+        chip: "ESP32-S3",
+        pwr_button: false,
+        buttons: &[(Button::Primary, "BOOT")],
+    },
+    BoardInfo {
+        env: "waveshare_lcd_185",
+        name: "LCD 1.85\"",
+        product: "Waveshare ESP32-S3-Touch-LCD-1.85",
+        width: 360,
+        height: 360,
+        buy_url: "https://www.waveshare.com/esp32-s3-touch-lcd-1.85.htm?&aff_id=149786",
+        summary: "360×360 · round",
         chip: "ESP32-S3",
         pwr_button: false,
         buttons: &[(Button::Primary, "BOOT")],

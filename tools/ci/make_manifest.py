@@ -45,6 +45,7 @@ DISPLAY_NAMES = {
     "waveshare_lcd_147_c6": "Waveshare ESP32-C6 LCD 1.47\"",
     "waveshare_lcd_21": "Waveshare ESP32-S3 LCD 2.1\" (round)",
     "waveshare_lcd_28c": "Waveshare ESP32-S3 LCD 2.8\" C (round)",
+    "waveshare_lcd_185": "Waveshare ESP32-S3 LCD 1.85\" (round)",
     "lilygo_t4s3": "LILYGO T4-S3 AMOLED 2.41\"",
     "waveshare_lcd_183": "Waveshare ESP32-S3 LCD 1.83\"",
     "esp32_s3_4848s040": "Guition ESP32-S3 4848S040 (4\")",

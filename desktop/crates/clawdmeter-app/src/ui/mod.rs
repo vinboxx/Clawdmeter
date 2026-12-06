@@ -75,6 +75,7 @@ const ASSETS: &[(&str, &[u8])] = bundled![
         "waveshare_lcd_147_c6_nontouch",
         "waveshare_lcd_21",
         "waveshare_lcd_28c",
+        "waveshare_lcd_185",
         "lilygo_t4s3",
         "waveshare_lcd_183",
         "esp32_s3_4848s040",
